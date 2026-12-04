@@ -1,1 +1,4 @@
+User-agent: *
+Allow: /
 
+Sitemap: https://pranita-financial-services.pages.dev/sitemap.xml
