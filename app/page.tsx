@@ -33,7 +33,7 @@ export default function Home() {
             </div>
             <div className="premium-hero-points"><span><i/> Clear product information</span><span><i/> Risk-aware conversations</span></div>
           </div>
-          <div className="premium-visual" aria-label="Abstract illustration of financial planning and long-term goals">
+          <div className="premium-visual" role="img" aria-label="Abstract illustration of financial planning and long-term goals">
             <div className="premium-visual-glow"/>
             <div className="premium-orbit premium-orbit-one"/>
             <div className="premium-orbit premium-orbit-two"/>
